@@ -1,1 +1,3 @@
-# LangaugeResourcesPool
+Language Pool: Language Aggregation Library
+
+The language aggregation library is a site that aggregates a variety of language resources for a particular language and compiles user reviews and ratings for public use. The website also contains other features, including: the ability to start a playlist, or a pre-made path for a language, reducing indecisiveness; private language logs, allowing you to record your own personal thoughts or memories about a resource; detailed descriptions about a resource so you can validate it and see how it may be able to fit into your plan without having to extensively research it yourself. 
